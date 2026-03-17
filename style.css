@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #000;
+    --fg: #fff;
+    --gb: #393939;
+    --cb: #ebf2ff81;
+}
+
+
+
+
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #fff;
+        --fg: #000;
+        --gb: #8a8a8a;
+        
+        --cb: #1d1d1d5e;
+        
+    }
+}
+
+html {
+    color-scheme: light dark;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    color: var(--fg);
+    font-family: "Roboto", sans-serif;
+}
+
+.villainf {
+    color: var(--bg);
+    font-size: 25px;
+    font-weight: bolder;
+    margin-top: 20px;
+}
+
+.text {
+    color: var(--gb);
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.card img {
+
+    width: 400px;
+    height: 400px;
+    border-radius: 10px;
+}
+
+.villaratings {
+    margin-bottom: 20px;
+    gap: 10px;
+    justify-content: space-between;
+    display: flex;
+}
+
+.left {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--cb);
+    border-radius: 10px;
+    height: max-content;
+    width: 200px;
+    padding: 10px;
+}
+
+.numtext {
+    color: var(--gb);
+    font-size: 10px;
+}
+
+.num {
+    color: var(--bg);
+    font-size: 20px;
+    margin: 4px;
+}
+
+.reserve {
+    color: var(--bg);
+    background-color: var(--fg);
+    width: 400px;
+    border: 1px solid var(--bg);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.right {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--cb);
+    height: max-content;
+    width: 200px;
+    padding: 10px 5px;
+}
+
+.card {
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px var(--bg);
+    background-color: var(--fg);
+    width: 430px;
+    height: max-content;
+    padding: 15px;
+}
